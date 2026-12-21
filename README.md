@@ -36,6 +36,7 @@ Official binary plugin catalog & `.lpp` release distribution for **[larp-phone-h
 ---
 
 ## 注意事项
-- **X (`x-phone`) / TikTok (`tiktok-phone`)**：首次使用前请在 WebUI 插件卡片点击 **「打开登录窗口」** 在桌面完成登录（如需代理请先在卡片设置中填写 `proxy` 并保存），登录态独立保存在 `profiles/<场景>/<id>_webview/`，升级插件不丢失。
-- **GBA 掌机 (`gba-emu`)**：内置开源测试卡带可即装即玩；自备 `.gba` ROM 请放入 `plugins\gba-emu\roms\` 或在 WebUI 中修改 `rom_dir` 路径热扫描。
+- **完全自闭环数据**：所有插件的运行数据、缓存、片源与 WebView2/Electron 登录态均自闭环保存在各自插件目录下的 `plugins\<id>\data\`（不写入系统 `%APPDATA%` / `%LOCALAPPDATA%`），通过 `.lpp` 覆盖升级时 Hub 自动保留 `data\` 与 `roms\`（含目录软链接/Junction）。
+- **X (`x-phone`) / TikTok (`tiktok-phone`)**：首次使用前请在 WebUI 插件卡片点击 **「打开登录窗口」** 在桌面完成登录（如需代理请先在卡片设置中填写 `proxy` 并保存），登录态保存在 `plugins\<id>\data\webview2\`。
+- **GBA 掌机 (`gba-emu`)**：内置开源测试卡带可即装即玩；自备 `.gba` ROM 请放入 `plugins\gba-emu\roms\`（支持将该目录做软链接/Junction 指向外部 ROM 库，或在 WebUI 修改 `rom_dir`）。
 - **许可证**：每个 `.lpp` 压缩包内均附带对应组件的 `LICENSE` 文件。

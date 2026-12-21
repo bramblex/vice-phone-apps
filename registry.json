@@ -7,8 +7,8 @@
         "version":  "0.1.0",
         "accent":  "#ff3b5c",
         "download_url":  "https://github.com/bramblex/larp-phone-hub-plugins/releases/download/v0.1.0/hongguo.lpp",
-        "sha256":  "8d54c654e69cecca1d73a1726817d9960998fb5fce9ffd16fbd011d83ff1cf2d",
-        "size_bytes":  167397087,
+        "sha256":  "25449927af8530d4e2f15678d82f23765f9b2075cdb70ffb74b587e45e447c05",
+        "size_bytes":  167397341,
         "has_login":  false
     },
     {
@@ -19,8 +19,8 @@
         "version":  "0.1.0",
         "accent":  "#f59e0b",
         "download_url":  "https://github.com/bramblex/larp-phone-hub-plugins/releases/download/v0.1.0/hghub.lpp",
-        "sha256":  "4a1f48ce97a427bee6b3b3fd7365348ab178fbdcf59d5f224e176c18c8c4a015",
-        "size_bytes":  5154334,
+        "sha256":  "570f7aeee8be0d80c62f6efb1b9f771b31a8c089895eb52b8c5427ce7d5dc074",
+        "size_bytes":  5156193,
         "has_login":  true
     },
     {
@@ -31,8 +31,8 @@
         "version":  "0.1.0",
         "accent":  "#8b5cf6",
         "download_url":  "https://github.com/bramblex/larp-phone-hub-plugins/releases/download/v0.1.0/gba-phone-plugin.lpp",
-        "sha256":  "02524bf272c926e4cde408571411c71c8e33f0e12f6375ff02b5a5f25070a9b0",
-        "size_bytes":  548859,
+        "sha256":  "707ef6aa108f681071a4325033239f90c88f4db8ca9e109332b321ceba11ffb8",
+        "size_bytes":  550044,
         "has_login":  false
     },
     {
@@ -43,8 +43,8 @@
         "version":  "0.1.0",
         "accent":  "#1d9bf0",
         "download_url":  "https://github.com/bramblex/larp-phone-hub-plugins/releases/download/v0.1.0/x-phone.lpp",
-        "sha256":  "9b9d647df8276355cf42240a691b9c770542fad4df0870cbde9487e9464ae2cd",
-        "size_bytes":  439734,
+        "sha256":  "8051c0a7dd2f08f4feafdaf1438a3edf2fff5627ef9496166440419e10cb2409",
+        "size_bytes":  440030,
         "has_login":  true
     },
     {
@@ -55,8 +55,8 @@
         "version":  "0.1.0",
         "accent":  "#fe2c55",
         "download_url":  "https://github.com/bramblex/larp-phone-hub-plugins/releases/download/v0.1.0/tiktok-phone.lpp",
-        "sha256":  "c39c7cebf9937512b2f681c69ca2e752417af714311086670231e05af566c74b",
-        "size_bytes":  440012,
+        "sha256":  "affd4619993cc69e664b952b61f88f6a6a14adc2d3d415abd6c44dad1e4ce75b",
+        "size_bytes":  440308,
         "has_login":  true
     }
 ]
