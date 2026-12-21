@@ -1,0 +1,62 @@
+[
+    {
+        "id":  "hongguo",
+        "name":  "红果短剧",
+        "subtitle":  "竖屏追剧",
+        "description":  "红果短剧竖屏追剧插件（便携全量包，含离屏渲染与推流器，支持热调音量/快进步长/默认频道/帧率）",
+        "version":  "0.1.0",
+        "accent":  "#ff3b5c",
+        "download_url":  "https://github.com/bramblex/larp-phone-hub-plugins/releases/download/v0.1.0/hongguo.lpp",
+        "sha256":  "8d54c654e69cecca1d73a1726817d9960998fb5fce9ffd16fbd011d83ff1cf2d",
+        "size_bytes":  167397087,
+        "has_login":  false
+    },
+    {
+        "id":  "hghub",
+        "name":  "黄果短剧",
+        "subtitle":  "插件短剧",
+        "description":  "黄果短剧多源聚合插件（内置 33 个脱敏片源首次自动初始化并默认全开，支持桌面大窗管理订阅）",
+        "version":  "0.1.0",
+        "accent":  "#f59e0b",
+        "download_url":  "https://github.com/bramblex/larp-phone-hub-plugins/releases/download/v0.1.0/hghub.lpp",
+        "sha256":  "4a1f48ce97a427bee6b3b3fd7365348ab178fbdcf59d5f224e176c18c8c4a015",
+        "size_bytes":  5154334,
+        "has_login":  true
+    },
+    {
+        "id":  "gba-emu",
+        "name":  "GBA 掌机",
+        "subtitle":  "便携 GBA 模拟器",
+        "description":  "纯 Rust GBA 掌机模拟器（内置 HLE BIOS 与测试卡带，支持动作游戏按键释放、长按 RB/E 强退、.sav 电池存档与即时存档）",
+        "version":  "0.1.0",
+        "accent":  "#8b5cf6",
+        "download_url":  "https://github.com/bramblex/larp-phone-hub-plugins/releases/download/v0.1.0/gba-phone-plugin.lpp",
+        "sha256":  "02524bf272c926e4cde408571411c71c8e33f0e12f6375ff02b5a5f25070a9b0",
+        "size_bytes":  548859,
+        "has_login":  false
+    },
+    {
+        "id":  "x-phone",
+        "name":  "X (Twitter)",
+        "subtitle":  "刷推 / 看视频",
+        "description":  "X (Twitter) 竖屏插件（WebView2 轻量壳，支持外部登录窗口、代理配置与 Profile 独立登录态隔离）",
+        "version":  "0.1.0",
+        "accent":  "#1d9bf0",
+        "download_url":  "https://github.com/bramblex/larp-phone-hub-plugins/releases/download/v0.1.0/x-phone.lpp",
+        "sha256":  "9b9d647df8276355cf42240a691b9c770542fad4df0870cbde9487e9464ae2cd",
+        "size_bytes":  439734,
+        "has_login":  true
+    },
+    {
+        "id":  "tiktok-phone",
+        "name":  "TikTok",
+        "subtitle":  "竖屏短视频",
+        "description":  "TikTok 竖屏短视频插件（WebView2 轻量壳，支持外部登录窗口、代理配置与 8 键上下刷视频）",
+        "version":  "0.1.0",
+        "accent":  "#fe2c55",
+        "download_url":  "https://github.com/bramblex/larp-phone-hub-plugins/releases/download/v0.1.0/tiktok-phone.lpp",
+        "sha256":  "c39c7cebf9937512b2f681c69ca2e752417af714311086670231e05af566c74b",
+        "size_bytes":  440012,
+        "has_login":  true
+    }
+]
