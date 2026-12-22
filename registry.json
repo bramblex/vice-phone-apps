@@ -7,8 +7,8 @@
         "version":  "0.1.0",
         "accent":  "#ff3b5c",
         "download_url":  "https://github.com/bramblex/larp-phone-hub-plugins/releases/download/v0.1.0/hongguo.lpp",
-        "sha256":  "25449927af8530d4e2f15678d82f23765f9b2075cdb70ffb74b587e45e447c05",
-        "size_bytes":  167397341,
+        "sha256":  "7ca4fd124d0def375260b8574e57ab1c7d411f59e5b0600b061fefc6e660cf9b",
+        "size_bytes":  167397377,
         "has_login":  false
     },
     {
@@ -19,20 +19,20 @@
         "version":  "0.1.0",
         "accent":  "#f59e0b",
         "download_url":  "https://github.com/bramblex/larp-phone-hub-plugins/releases/download/v0.1.0/hghub.lpp",
-        "sha256":  "570f7aeee8be0d80c62f6efb1b9f771b31a8c089895eb52b8c5427ce7d5dc074",
-        "size_bytes":  5156193,
+        "sha256":  "20ff15a476a320baf2784b75add3903c26e07b0b94b8bcbd96d46f5e99d52b1d",
+        "size_bytes":  5155067,
         "has_login":  true
     },
     {
         "id":  "gba-emu",
         "name":  "GBA 掌机",
         "subtitle":  "便携 GBA 模拟器",
-        "description":  "纯 Rust GBA 掌机模拟器（内置 HLE BIOS 与测试卡带，支持动作游戏按键释放、长按 RB/E 强退、.sav 电池存档与即时存档）",
+        "description":  "纯 Rust GBA 掌机模拟器（内置 HLE BIOS 与测试卡带，支持 LB/RB 实体 L/R 键、动作按键释放、长按 R3/H 强退、.sav 电池存档与即时存档）",
         "version":  "0.1.0",
         "accent":  "#8b5cf6",
         "download_url":  "https://github.com/bramblex/larp-phone-hub-plugins/releases/download/v0.1.0/gba-phone-plugin.lpp",
-        "sha256":  "707ef6aa108f681071a4325033239f90c88f4db8ca9e109332b321ceba11ffb8",
-        "size_bytes":  550044,
+        "sha256":  "15155dd56fb0c799eafc9c159a97f1a9abb19a72c69639ad9775826829ed8407",
+        "size_bytes":  550168,
         "has_login":  false
     },
     {
@@ -43,8 +43,8 @@
         "version":  "0.1.0",
         "accent":  "#1d9bf0",
         "download_url":  "https://github.com/bramblex/larp-phone-hub-plugins/releases/download/v0.1.0/x-phone.lpp",
-        "sha256":  "8051c0a7dd2f08f4feafdaf1438a3edf2fff5627ef9496166440419e10cb2409",
-        "size_bytes":  440030,
+        "sha256":  "ffda70b8d341b999319279df8ba588e4f4b0cef0fddcd4efbb520e3d794cfb23",
+        "size_bytes":  449787,
         "has_login":  true
     },
     {
@@ -55,8 +55,8 @@
         "version":  "0.1.0",
         "accent":  "#fe2c55",
         "download_url":  "https://github.com/bramblex/larp-phone-hub-plugins/releases/download/v0.1.0/tiktok-phone.lpp",
-        "sha256":  "affd4619993cc69e664b952b61f88f6a6a14adc2d3d415abd6c44dad1e4ce75b",
-        "size_bytes":  440308,
+        "sha256":  "cff0eff024b6c2746faaebb7dce1995f9ef9911f1b4801457e46a26682793539",
+        "size_bytes":  450065,
         "has_login":  true
     }
 ]
