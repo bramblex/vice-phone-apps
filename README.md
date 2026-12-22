@@ -10,8 +10,8 @@ Official **LarpPhoneApp** catalog & `.lpa` release distribution for **[LarpPhone
 
 | 应用 | 运行时 | 版本 | 体积 | 说明 | 直接下载 |
 |---|---|---|---|---|---|
-| **红果短剧** (`hongguo`) | `native` | `v0.1.0` | 159.57 MB | 红果短剧竖屏追剧应用（原生 Electron 离屏渲染直连 LPH1/LPF1 命名管道，零中转进程，支持热调音量/快进步长/频道/帧率） | [hongguo.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v0.2.0/hongguo.lpa) |
-| **黄果短剧** (`hghub`) | `native` | `v0.1.0` | 4.92 MB | 黄果短剧多源聚合应用（内置 33 个脱敏片源首次自动初始化，直连 LPH1/LPF1 命名管道，支持桌面大窗管理订阅） | [hghub.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v0.2.0/hghub.lpa) |
+| **红果短剧** (`hongguo`) | `webapp` | `v0.2.0` | 9.27 MB | 红果短剧竖屏追剧 WebApp（零 Electron 托管 Node 后端 + VirtualHost 固定安全域名，体积直降 95%，支持桌面选剧窗与 10 键控制） | [hongguo.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v0.2.0/hongguo.lpa) |
+| **黄果短剧** (`hghub`) | `webapp` | `v0.2.0` | 5.33 MB | 黄果短剧多源聚合 WebApp（混合模式静态前端 + Rust 无头 API 后端 + VirtualHost，内置 33 个脱敏片源自动初始化，支持桌面管理窗） | [hghub.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v0.2.0/hghub.lpa) |
 | **GBA 掌机** (`gba-emu`) | `native` | `v0.1.0` | 538.1 KB | 纯 Rust GBA 掌机模拟器（内置 HLE BIOS 与测试卡带，纯标准库直连 LPH1/LPF1 管道，支持 LB/RB 实体键、动作释放、长按 R3/H 强退与 .sav 存档） | [gba-emu.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v0.2.0/gba-emu.lpa) |
 | **X (Twitter)** (`x-phone`) | `webapp` | `v0.2.0` | 4.9 KB | X (Twitter) 竖屏 WebApp（纯声明式零 .exe 包，由 LarpPhone 内置系统 WebView2 托管，支持桌面登录窗、代理配置与 10 键刷推） | [x-phone.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v0.2.0/x-phone.lpa) |
 | **TikTok** (`tiktok-phone`) | `webapp` | `v0.2.0` | 4.8 KB | TikTok 竖屏短视频 WebApp（纯声明式零 .exe 包，由 LarpPhone 内置系统 WebView2 托管，支持桌面登录窗、代理配置与上下刷视频） | [tiktok-phone.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v0.2.0/tiktok-phone.lpa) |
