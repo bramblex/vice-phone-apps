@@ -1,10 +1,7 @@
 # larp-phone-apps
 
-[English](#english) · [简体中文](#简体中文)
-
 Official **LarpPhoneApp** catalog & `.lpa` release distribution for **[LarpPhone](https://github.com/bramblex/larp-phone)** (GTA VI in-game smartphone OS).
 
-> This repository hosts `.lpa` packages and the online store manifest [`registry.json`](registry.json). `webapp` apps (such as X / TikTok / Bili Live) are purely declarative zero-`.exe` packages hosted directly by `larp-phone.exe`'s built-in WebView2 runtime.  
 > 本仓库仅提供 `.lpa` 应用包分发与在线商店清单 [`registry.json`](registry.json)；`webapp` 类应用（如 X / TikTok / 优酱直播）为纯声明式零 `.exe` 包，由 `larp-phone.exe` 内置系统 WebView2 直接托管推流。
 
 ---
@@ -13,12 +10,12 @@ Official **LarpPhoneApp** catalog & `.lpa` release distribution for **[LarpPhone
 
 | App / 应用 | Runtime / 运行时 | Version / 版本 | Size / 体积 | Description / 说明 | Download / 直接下载 |
 |---|---|---|---|---|---|
-| **红果短剧** (`hongguo`) | `webapp` | `v0.2.0` | 9.27 MB | Vertical short-drama WebApp (managed Node backend + VirtualHost, 10-key control) / 红果短剧竖屏追剧 WebApp（零 Electron 托管 Node 后端 + VirtualHost 固定安全域名，支持桌面选剧窗与 10 键控制） | [hongguo.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.1/hongguo.lpa) |
-| **黄果短剧** (`hghub`) | `webapp` | `v0.2.0` | 5.33 MB | Multi-source short-drama aggregator WebApp (hybrid static UI + headless Rust API + VirtualHost) / 黄果短剧多源聚合 WebApp（混合模式静态前端 + Rust 无头 API 后端 + VirtualHost，内置 33 个脱敏片源自动初始化） | [hghub.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.1/hghub.lpa) |
-| **GBA 掌机** (`gba-emu`) | `native` | `v1.0.0` | 426.3 KB | Pure Rust GBA emulator (built-in HLE BIOS & test ROM, Dual Named Pipes, Gamepad + PC KBM, Hold Start quick menu & `.sav` saves) / 纯 Rust GBA 掌机模拟器（内置 HLE BIOS 与测试卡带，双 Named Pipe 直连，支持手柄与 PC 键鼠、长按 Start 菜单与 `.sav` 存档） | [gba-emu.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.1/gba-emu.lpa) |
-| **X (Twitter)** (`x-phone`) | `webapp` | `v0.2.0` | 4.9 KB | Zero-`.exe` vertical X (Twitter) WebApp with desktop login window, proxy support & 10-key navigation / X (Twitter) 竖屏 WebApp（纯声明式零 .exe 包，支持桌面登录窗、代理配置与 10 键刷推） | [x-phone.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.1/x-phone.lpa) |
-| **TikTok** (`tiktok-phone`) | `webapp` | `v0.2.0` | 4.8 KB | Zero-`.exe` vertical TikTok WebApp with desktop login window & proxy support / TikTok 竖屏短视频 WebApp（纯声明式零 .exe 包，支持桌面登录窗、代理配置与上下刷视频） | [tiktok-phone.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.1/tiktok-phone.lpa) |
-| **优酱直播** (`bili-live`) | `webapp` | `v0.2.0` | 38.2 KB | Zero-`.exe` Bilibili Live vertical WebApp with custom room hot-reload & 10-key controls / B 站竖屏直播 WebApp（纯声明式零 .exe 包，支持自定义房间号热重载、10 键静音/调音/刷新） | [bili-live.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.1/bili-live.lpa) |
+| **红果短剧** (`hongguo`) | `webapp` | `v0.2.1` | 42.26 MB | Vertical short-drama WebApp (bundled standalone Node.js runtime, out-of-the-box, VirtualHost + 10-key control) / 红果短剧竖屏追剧 WebApp（内置独立 Node 运行时开箱即用、零 Electron、VirtualHost 固定安全域名与 10 键控制） | [hongguo.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.1/hongguo.lpa) |
+| **黄果短剧** (`hghub`) | `webapp` | `v0.2.0` | 5.33 MB | Multi-source short-drama aggregator WebApp (hybrid static UI + bundled Rust API backend + VirtualHost) / 黄果短剧多源聚合 WebApp（混合模式静态前端 + 内置 Rust 无头 API 后端 + VirtualHost，内置 33 个脱敏片源自动初始化） | [hghub.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.1/hghub.lpa) |
+| **GBA 掌机** (`gba-emu`) | `native` | `v1.0.0` | 426.3 KB | Pure Rust GBA emulator (built-in HLE BIOS & test ROM, Dual Named Pipes, Gamepad + PC KBM, Hold Start quick menu & .sav saves) / 纯 Rust GBA 掌机模拟器（内置 HLE BIOS 与测试卡带，双 Named Pipe 直连，支持手柄与 PC 键鼠、长按 Start 菜单与 .sav 存档） | [gba-emu.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.1/gba-emu.lpa) |
+| **X (Twitter)** (`x-phone`) | `webapp` | `v0.2.0` | 4.9 KB | Zero-.exe vertical X (Twitter) WebApp with desktop login window, proxy support & 10-key navigation / X (Twitter) 竖屏 WebApp（纯声明式零 .exe 包，支持桌面登录窗、代理配置与 10 键刷推） | [x-phone.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.1/x-phone.lpa) |
+| **TikTok** (`tiktok-phone`) | `webapp` | `v0.2.0` | 4.8 KB | Zero-.exe vertical TikTok WebApp with desktop login window & proxy support / TikTok 竖屏短视频 WebApp（纯声明式零 .exe 包，支持桌面登录窗、代理配置与上下刷视频） | [tiktok-phone.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.1/tiktok-phone.lpa) |
+| **优酱直播** (`bili-live`) | `webapp` | `v0.2.0` | 38.2 KB | Zero-.exe Bilibili Live vertical WebApp with custom room hot-reload & 10-key controls / B 站竖屏直播 WebApp（纯声明式零 .exe 包，支持自定义房间号热重载、10 键静音/调音/刷新） | [bili-live.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.1/bili-live.lpa) |
 
 ---
 
