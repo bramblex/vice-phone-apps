@@ -9,8 +9,8 @@
         "runtime":  "webapp",
         "accent":  "#ff3b5c",
         "download_url":  "https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.1/hongguo.lpa",
-        "sha256":  "c0a4026953ce33d2faf7520c299998e8e89d7f6135ff6099a0ef303b5e2b413b",
-        "size_bytes":  9722398,
+        "sha256":  "10f6296d087afba13018095cab3081147fc14013715428e89dff379adfb74738",
+        "size_bytes":  9722902,
         "has_login":  true
     },
     {
@@ -23,8 +23,8 @@
         "runtime":  "webapp",
         "accent":  "#f59e0b",
         "download_url":  "https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.1/hghub.lpa",
-        "sha256":  "13d7b4470063e0e710ff5625eb23b4c79f6074a8efe2418c7f2e9e319f43b8cb",
-        "size_bytes":  5588555,
+        "sha256":  "086a24a59cde085179a4f71302c088b8ced23a6654fc4b05ceab13bef405d974",
+        "size_bytes":  5588739,
         "has_login":  true
     },
     {
@@ -37,8 +37,8 @@
         "runtime":  "native",
         "accent":  "#8b5cf6",
         "download_url":  "https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.1/gba-emu.lpa",
-        "sha256":  "230e5e635952018feb49e843654db99594cb2bbe124ff37b44f36ff463273499",
-        "size_bytes":  435053,
+        "sha256":  "cd8832c38f610c3c33cb22c5a43539ecdea2dd23a4f9a94b45387cf7db472ab5",
+        "size_bytes":  436497,
         "has_login":  false
     },
     {
