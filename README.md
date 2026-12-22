@@ -1,43 +1,56 @@
 # larp-phone-apps
 
+[English](#english) · [简体中文](#简体中文)
+
 Official **LarpPhoneApp** catalog & `.lpa` release distribution for **[LarpPhone](https://github.com/bramblex/larp-phone)** (GTA VI in-game smartphone OS).
 
+> This repository hosts `.lpa` packages and the online store manifest [`registry.json`](registry.json). `webapp` apps (such as X / TikTok / Bili Live) are purely declarative zero-`.exe` packages hosted directly by `larp-phone.exe`'s built-in WebView2 runtime.  
 > 本仓库仅提供 `.lpa` 应用包分发与在线商店清单 [`registry.json`](registry.json)；`webapp` 类应用（如 X / TikTok / 优酱直播）为纯声明式零 `.exe` 包，由 `larp-phone.exe` 内置系统 WebView2 直接托管推流。
 
 ---
 
-## 应用列表（Release `v1.0.0-alpha.1`）
+## App Catalog / 应用列表（Release `v1.0.0-alpha.1`）
 
-| 应用 | 运行时 | 版本 | 体积 | 说明 | 直接下载 |
+| App / 应用 | Runtime / 运行时 | Version / 版本 | Size / 体积 | Description / 说明 | Download / 直接下载 |
 |---|---|---|---|---|---|
-| **红果短剧** (`hongguo`) | `webapp` | `v0.2.0` | 9.27 MB | 红果短剧竖屏追剧 WebApp（零 Electron 托管 Node 后端 + VirtualHost 固定安全域名，体积直降 95%，支持桌面选剧窗与 10 键控制） | [hongguo.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.1/hongguo.lpa) |
-| **黄果短剧** (`hghub`) | `webapp` | `v0.2.0` | 5.33 MB | 黄果短剧多源聚合 WebApp（混合模式静态前端 + Rust 无头 API 后端 + VirtualHost，内置 33 个脱敏片源自动初始化，支持桌面管理窗） | [hghub.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.1/hghub.lpa) |
-| **GBA 掌机** (`gba-emu`) | `native` | `v1.0.0` | 426.3 KB | 纯 Rust GBA 掌机模拟器（内置 HLE BIOS 与测试卡带，双 Named Pipe 直连零 WebSocket，支持 LB/RB 实体键、动作释放、长按 R3/H 强退与 .sav 存档） | [gba-emu.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.1/gba-emu.lpa) |
-| **X (Twitter)** (`x-phone`) | `webapp` | `v0.2.0` | 4.9 KB | X (Twitter) 竖屏 WebApp（纯声明式零 .exe 包，由 LarpPhone 内置系统 WebView2 托管，支持桌面登录窗、代理配置与 10 键刷推） | [x-phone.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.1/x-phone.lpa) |
-| **TikTok** (`tiktok-phone`) | `webapp` | `v0.2.0` | 4.8 KB | TikTok 竖屏短视频 WebApp（纯声明式零 .exe 包，由 LarpPhone 内置系统 WebView2 托管，支持桌面登录窗、代理配置与上下刷视频） | [tiktok-phone.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.1/tiktok-phone.lpa) |
-| **优酱直播** (`bili-live`) | `webapp` | `v0.2.0` | 38.2 KB | B 站竖屏直播 WebApp（纯声明式零 .exe 包，支持自定义房间号热重载、10 键静音/调音/刷新） | [bili-live.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.1/bili-live.lpa) |
+| **红果短剧** (`hongguo`) | `webapp` | `v0.2.0` | 9.27 MB | Vertical short-drama WebApp (managed Node backend + VirtualHost, 10-key control) / 红果短剧竖屏追剧 WebApp（零 Electron 托管 Node 后端 + VirtualHost 固定安全域名，支持桌面选剧窗与 10 键控制） | [hongguo.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.1/hongguo.lpa) |
+| **黄果短剧** (`hghub`) | `webapp` | `v0.2.0` | 5.33 MB | Multi-source short-drama aggregator WebApp (hybrid static UI + headless Rust API + VirtualHost) / 黄果短剧多源聚合 WebApp（混合模式静态前端 + Rust 无头 API 后端 + VirtualHost，内置 33 个脱敏片源自动初始化） | [hghub.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.1/hghub.lpa) |
+| **GBA 掌机** (`gba-emu`) | `native` | `v1.0.0` | 426.3 KB | Pure Rust GBA emulator (built-in HLE BIOS & test ROM, Dual Named Pipes, Gamepad + PC KBM, Hold Start quick menu & `.sav` saves) / 纯 Rust GBA 掌机模拟器（内置 HLE BIOS 与测试卡带，双 Named Pipe 直连，支持手柄与 PC 键鼠、长按 Start 菜单与 `.sav` 存档） | [gba-emu.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.1/gba-emu.lpa) |
+| **X (Twitter)** (`x-phone`) | `webapp` | `v0.2.0` | 4.9 KB | Zero-`.exe` vertical X (Twitter) WebApp with desktop login window, proxy support & 10-key navigation / X (Twitter) 竖屏 WebApp（纯声明式零 .exe 包，支持桌面登录窗、代理配置与 10 键刷推） | [x-phone.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.1/x-phone.lpa) |
+| **TikTok** (`tiktok-phone`) | `webapp` | `v0.2.0` | 4.8 KB | Zero-`.exe` vertical TikTok WebApp with desktop login window & proxy support / TikTok 竖屏短视频 WebApp（纯声明式零 .exe 包，支持桌面登录窗、代理配置与上下刷视频） | [tiktok-phone.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.1/tiktok-phone.lpa) |
+| **优酱直播** (`bili-live`) | `webapp` | `v0.2.0` | 38.2 KB | Zero-`.exe` Bilibili Live vertical WebApp with custom room hot-reload & 10-key controls / B 站竖屏直播 WebApp（纯声明式零 .exe 包，支持自定义房间号热重载、10 键静音/调音/刷新） | [bili-live.lpa](https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.1/bili-live.lpa) |
 
 ---
 
-## 安装方式（任选其一）
+## English
 
-### 方式 1：LarpPhone 内置管理窗商店一键安装（推荐）
-1. 双击 `larp-phone-manager.cmd`（或运行 `larp-phone.exe manager`）打开内置 WebView2 管理窗口（`http://manager.larpphone.local/`）；
-2. 在 **「应用商店」** 卡片点击 **「刷新商店」**（默认源即指向本仓库 `registry.json`）；
-3. 点击对应应用的 **「一键安装」**，LarpPhone 自动下载、校验 SHA-256 并热加载到游戏手机桌面。
+### Installation
+1. **Built-in Manager Store (Recommended)**: Open `Launcher.exe` → **LarpPhone Manager** (or run `larp-phone.exe manager`), click **Refresh Store**, and click **Install .lpa** (auto-verifies SHA-256 and hot-reloads onto the in-game phone desktop).
+2. **Drag & Drop `.lpa`**: Download any `.lpa` from [Releases](https://github.com/bramblex/larp-phone-apps/releases/tag/v1.0.0-alpha.1) and drop it into the Manager install box.
+3. **CLI**:
+   ```powershell
+   .\larp-phone.exe app install <local-path-or-release-url>
+   ```
 
-### 方式 2：手动拖拽 `.lpa` 安装
-从 [Releases](https://github.com/bramblex/larp-phone-apps/releases/tag/v1.0.0-alpha.1) 下载 `.lpa` 文件，直接拖进 LarpPhone 管理窗虚线框即可安装。
-
-### 方式 3：命令行安装
-```powershell
-.\larp-phone.exe app install <本地路径或 Release URL>
-```
+### Notes
+- **Self-contained Data**: All runtime data, caches, and WebView2 cookies stay inside `apps\<id>\data\` (never pollutes `%APPDATA%` / `%LOCALAPPDATA%`), and upgrades preserve `data\` and `roms\` (including junctions/symlinks).
+- **X (`x-phone`) / TikTok (`tiktok-phone`)**: Click **Open Login / Settings** in Manager on first use to sign in inside the isolated WebView2 window (set `proxy` first if needed).
+- **GBA Emulator (`gba-emu`)**: Ships with an open-source test ROM; place your own `.gba` ROMs in `apps\gba-emu\roms\` (or configure `rom_dir` in Manager).
 
 ---
 
-## 注意事项
-- **完全自闭环数据**：所有应用的运行数据、缓存、片源与 WebView2/Electron 登录态均自闭环保存在 `apps\<id>\data\`（不写入系统 `%APPDATA%` / `%LOCALAPPDATA%`），通过 `.lpa` 覆盖升级时自动保留 `data\` 与 `roms\`（含目录软链接/Junction）。
-- **X (`x-phone`) / TikTok (`tiktok-phone`)**：首次使用前请在管理窗点击 **「打开登录窗口」** 在内置 WebView2 窗口完成登录（如需代理请先在卡片设置中填写 `proxy` 并保存），登录态保存在 `apps\<id>\data\webview2\`。
+## 简体中文
+
+### 安装方式（任选其一）
+1. **LarpPhone 内置管理窗商店一键安装（推荐）**：打开 `Launcher.exe` → **「LarpPhone 管理窗口」**（或运行 `larp-phone.exe manager`），在 **「应用商店」** 点击 **「刷新商店」** → **「一键安装 .lpa」**，自动校验 SHA-256 并热加载到游戏手机桌面。
+2. **手动拖拽 `.lpa` 安装**：从 [Releases](https://github.com/bramblex/larp-phone-apps/releases/tag/v1.0.0-alpha.1) 下载 `.lpa` 文件，直接拖进管理窗虚线框即可安装。
+3. **命令行安装**：
+   ```powershell
+   .\larp-phone.exe app install <本地路径或 Release URL>
+   ```
+
+### 注意事项
+- **完全自闭环数据**：所有应用的运行数据、缓存、片源与 WebView2 登录态均自闭环保存在 `apps\<id>\data\`（不写入系统 `%APPDATA%` / `%LOCALAPPDATA%`），通过 `.lpa` 覆盖升级时自动保留 `data\` 与 `roms\`（含目录软链接/Junction）。
+- **X (`x-phone`) / TikTok (`tiktok-phone`)**：首次使用前请在管理窗点击 **「打开登录/设置窗口」** 在内置 WebView2 窗口完成登录（如需代理请先在卡片设置中填写 `proxy` 并保存）。
 - **GBA 掌机 (`gba-emu`)**：内置开源测试卡带可即装即玩；自备 `.gba` ROM 请放入 `apps\gba-emu\roms\`（支持软链接/Junction 或在管理窗修改 `rom_dir`）。
 - **许可证**：每个 `.lpa` 压缩包内均附带对应组件的 `LICENSE` 文件。
