@@ -8,7 +8,7 @@
         "min_phone_protocol":  1,
         "runtime":  "webapp",
         "accent":  "#ff3b5c",
-        "download_url":  "https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.2/hongguo.lpa",
+        "download_url":  "https://github.com/bramblex/vice-phone-apps/releases/download/v1.0.0-alpha.2/hongguo.lpa",
         "sha256":  "66f7baca203b52e4e7abcb28d961eab3117145bbcc19f492c3fc82eb0fc50be4",
         "size_bytes":  44315617,
         "has_login":  true
@@ -22,7 +22,7 @@
         "min_phone_protocol":  1,
         "runtime":  "webapp",
         "accent":  "#f59e0b",
-        "download_url":  "https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.2/hghub.lpa",
+        "download_url":  "https://github.com/bramblex/vice-phone-apps/releases/download/v1.0.0-alpha.2/hghub.lpa",
         "sha256":  "086a24a59cde085179a4f71302c088b8ced23a6654fc4b05ceab13bef405d974",
         "size_bytes":  5588739,
         "has_login":  true
@@ -36,7 +36,7 @@
         "min_phone_protocol":  1,
         "runtime":  "native",
         "accent":  "#8b5cf6",
-        "download_url":  "https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.2/gba-emu.lpa",
+        "download_url":  "https://github.com/bramblex/vice-phone-apps/releases/download/v1.0.0-alpha.2/gba-emu.lpa",
         "sha256":  "cd8832c38f610c3c33cb22c5a43539ecdea2dd23a4f9a94b45387cf7db472ab5",
         "size_bytes":  436497,
         "has_login":  false
@@ -50,7 +50,7 @@
         "min_phone_protocol":  1,
         "runtime":  "webapp",
         "accent":  "#1d9bf0",
-        "download_url":  "https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.2/x-phone.lpa",
+        "download_url":  "https://github.com/bramblex/vice-phone-apps/releases/download/v1.0.0-alpha.2/x-phone.lpa",
         "sha256":  "07299a99a2e42a0ddd1b53554a90a1eb3a62647a24132bd3aaedfbec789f023c",
         "size_bytes":  5024,
         "has_login":  true
@@ -64,7 +64,7 @@
         "min_phone_protocol":  1,
         "runtime":  "webapp",
         "accent":  "#fe2c55",
-        "download_url":  "https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.2/tiktok-phone.lpa",
+        "download_url":  "https://github.com/bramblex/vice-phone-apps/releases/download/v1.0.0-alpha.2/tiktok-phone.lpa",
         "sha256":  "d8cc3abbad2baaacb731cb86dc027c27c3301d766e09c6979db77058d8adf1a7",
         "size_bytes":  4942,
         "has_login":  true
@@ -78,7 +78,7 @@
         "min_phone_protocol":  1,
         "runtime":  "webapp",
         "accent":  "#fe2c55",
-        "download_url":  "https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.2/douyin-phone.lpa",
+        "download_url":  "https://github.com/bramblex/vice-phone-apps/releases/download/v1.0.0-alpha.2/douyin-phone.lpa",
         "sha256":  "71d370d85c59b03c10f738c0fd49ff409c7090069d269ca08606678faa50a5d3",
         "size_bytes":  15053,
         "has_login":  true
@@ -92,7 +92,7 @@
         "min_phone_protocol":  1,
         "runtime":  "webapp",
         "accent":  "#fb7299",
-        "download_url":  "https://github.com/bramblex/larp-phone-apps/releases/download/v1.0.0-alpha.2/bili-live.lpa",
+        "download_url":  "https://github.com/bramblex/vice-phone-apps/releases/download/v1.0.0-alpha.2/bili-live.lpa",
         "sha256":  "eb1fe4afa4c816940249f38548db5fe39382393bc082dbb007449c1a104b3041",
         "size_bytes":  39087,
         "has_login":  true
