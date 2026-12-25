@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/bramblex/vice-phone/main/brand/logo.png" width="96" height="96" alt="Vice Phone">
+
 # Vice Phone Apps
 
 Official **Vice Phone App** catalog & `.lpa` release distribution for **[Vice Phone](https://github.com/bramblex/vice-phone)** (GTA VI in-game smartphone OS).
